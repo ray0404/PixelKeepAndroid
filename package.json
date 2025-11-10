@@ -1,0 +1,25 @@
+{
+  "name": "pixelnotes",
+  "version": "1.0.0",
+  "description": "**Live Version:** [**https://pixelkeep.web.app**](https://pixelkeep.web.app)",
+  "main": "crypto-js.min.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ray0404/PixelKeep.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ray0404/PixelKeep/issues"
+  },
+  "homepage": "https://github.com/ray0404/PixelKeep#readme",
+  "dependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/core": "^7.4.4"
+  }
+}

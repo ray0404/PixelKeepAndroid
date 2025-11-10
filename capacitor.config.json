@@ -1,0 +1,6 @@
+{
+  "appId": "com.pixelnotes.app",
+  "appName": "PixelNotes",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
